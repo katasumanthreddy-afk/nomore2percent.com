@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import {
-  LayoutDashboard, KanbanSquare, HardHat, Sprout, Target, Building2, Map, Store, Users,
+  LayoutDashboard, BarChart3, KanbanSquare, HardHat, Sprout, Target, Building2, Map, Store, Users,
   IndianRupee, Handshake, ShieldCheck, LogOut, Menu, X,
 } from 'lucide-react';
 import { createInternalBrowserClient } from '@/lib/supabase-internal-browser';
@@ -39,6 +39,7 @@ const GROUPS: { label: string; items: Item[] }[] = [
   {
     label: 'Money',
     items: [
+      { href: '/internal/reports', label: 'Reports', icon: BarChart3, ownerOnly: true },
       { href: '/internal/fees', label: 'Fees', icon: IndianRupee, ownerOnly: true },
       { href: '/internal/deals', label: 'Deals', icon: Handshake },
     ],
